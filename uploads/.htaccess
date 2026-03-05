@@ -1,0 +1,9 @@
+# /uploads/.htaccess
+# Disable PHP execution inside uploads folder
+
+php_flag engine off
+Options -ExecCGI -Indexes
+AddHandler cgi-script .php .php3 .php4 .php5 .phtml .pl .py .sh .cgi
+
+# Deny direct access (optional – if serving via PHP script)
+# Deny from all
